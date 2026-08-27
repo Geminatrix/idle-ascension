@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Shadow Sovereign",
+      "hasCanvas": false,
+      "bodyTextLen": 145,
+      "bodyTextHash": "bd5e0e765929da77808bb260de5614f3455d67347186a5486b39c2c44e6a02d2",
+      "bodyTextPrefix": "PLAYER SYSTEM ONLINE Shadow Sovereign Idle ascension. Command a ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Shadow Sovereign",
+      "hasCanvas": false,
+      "bodyTextLen": 145,
+      "bodyTextHash": "bd5e0e765929da77808bb260de5614f3455d67347186a5486b39c2c44e6a02d2",
+      "bodyTextPrefix": "PLAYER SYSTEM ONLINE Shadow Sovereign Idle ascension. Command a ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
